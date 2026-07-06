@@ -1,0 +1,14 @@
+.\p04_fight_hal\heap_4.o: freeRTOS\portable\heap_4.c
+.\p04_fight_hal\heap_4.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\p04_fight_hal\heap_4.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/FreeRTOS.h
+.\p04_fight_hal\heap_4.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p04_fight_hal\heap_4.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p04_fight_hal\heap_4.o: freeRTOS\FreeRTOSConfig.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/projdefs.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/portable.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/deprecated_definitions.h
+.\p04_fight_hal\heap_4.o: freeRTOS/portable/portmacro.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/mpu_wrappers.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/task.h
+.\p04_fight_hal\heap_4.o: freeRTOS/include/list.h

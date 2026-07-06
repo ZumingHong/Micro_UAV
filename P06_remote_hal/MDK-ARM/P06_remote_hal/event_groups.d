@@ -1,0 +1,15 @@
+.\p06_remote_hal\event_groups.o: freeRTOS\event_groups.c
+.\p06_remote_hal\event_groups.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/FreeRTOS.h
+.\p06_remote_hal\event_groups.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p06_remote_hal\event_groups.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p06_remote_hal\event_groups.o: freeRTOS\FreeRTOSConfig.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/projdefs.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/portable.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/deprecated_definitions.h
+.\p06_remote_hal\event_groups.o: freeRTOS/portable/portmacro.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/mpu_wrappers.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/task.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/list.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/timers.h
+.\p06_remote_hal\event_groups.o: freeRTOS/include/event_groups.h

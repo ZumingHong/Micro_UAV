@@ -1,0 +1,12 @@
+.\p03_fight_hal\list.o: freeRTOS\list.c
+.\p03_fight_hal\list.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\p03_fight_hal\list.o: freeRTOS/include/FreeRTOS.h
+.\p03_fight_hal\list.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p03_fight_hal\list.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p03_fight_hal\list.o: freeRTOS\FreeRTOSConfig.h
+.\p03_fight_hal\list.o: freeRTOS/include/projdefs.h
+.\p03_fight_hal\list.o: freeRTOS/include/portable.h
+.\p03_fight_hal\list.o: freeRTOS/include/deprecated_definitions.h
+.\p03_fight_hal\list.o: freeRTOS/portable/portmacro.h
+.\p03_fight_hal\list.o: freeRTOS/include/mpu_wrappers.h
+.\p03_fight_hal\list.o: freeRTOS/include/list.h

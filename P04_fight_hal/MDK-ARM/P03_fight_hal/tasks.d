@@ -1,0 +1,16 @@
+.\p03_fight_hal\tasks.o: freeRTOS\tasks.c
+.\p03_fight_hal\tasks.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\p03_fight_hal\tasks.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/FreeRTOS.h
+.\p03_fight_hal\tasks.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p03_fight_hal\tasks.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p03_fight_hal\tasks.o: freeRTOS\FreeRTOSConfig.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/projdefs.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/portable.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/deprecated_definitions.h
+.\p03_fight_hal\tasks.o: freeRTOS/portable/portmacro.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/mpu_wrappers.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/task.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/list.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/timers.h
+.\p03_fight_hal\tasks.o: freeRTOS/include/stack_macros.h

@@ -1,0 +1,15 @@
+.\p04_fight_hal\event_groups.o: freeRTOS\event_groups.c
+.\p04_fight_hal\event_groups.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/FreeRTOS.h
+.\p04_fight_hal\event_groups.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p04_fight_hal\event_groups.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p04_fight_hal\event_groups.o: freeRTOS\FreeRTOSConfig.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/projdefs.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/portable.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/deprecated_definitions.h
+.\p04_fight_hal\event_groups.o: freeRTOS/portable/portmacro.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/mpu_wrappers.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/task.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/list.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/timers.h
+.\p04_fight_hal\event_groups.o: freeRTOS/include/event_groups.h

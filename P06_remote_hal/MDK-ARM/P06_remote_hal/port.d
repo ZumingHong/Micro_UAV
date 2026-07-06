@@ -1,0 +1,12 @@
+.\p06_remote_hal\port.o: freeRTOS\portable\port.c
+.\p06_remote_hal\port.o: freeRTOS/include/FreeRTOS.h
+.\p06_remote_hal\port.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p06_remote_hal\port.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p06_remote_hal\port.o: freeRTOS\FreeRTOSConfig.h
+.\p06_remote_hal\port.o: freeRTOS/include/projdefs.h
+.\p06_remote_hal\port.o: freeRTOS/include/portable.h
+.\p06_remote_hal\port.o: freeRTOS/include/deprecated_definitions.h
+.\p06_remote_hal\port.o: freeRTOS/portable/portmacro.h
+.\p06_remote_hal\port.o: freeRTOS/include/mpu_wrappers.h
+.\p06_remote_hal\port.o: freeRTOS/include/task.h
+.\p06_remote_hal\port.o: freeRTOS/include/list.h

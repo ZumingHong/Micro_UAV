@@ -1,0 +1,13 @@
+.\p03_fight_hal\croutine.o: freeRTOS\croutine.c
+.\p03_fight_hal\croutine.o: freeRTOS/include/FreeRTOS.h
+.\p03_fight_hal\croutine.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p03_fight_hal\croutine.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p03_fight_hal\croutine.o: freeRTOS\FreeRTOSConfig.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/projdefs.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/portable.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/deprecated_definitions.h
+.\p03_fight_hal\croutine.o: freeRTOS/portable/portmacro.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/mpu_wrappers.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/task.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/list.h
+.\p03_fight_hal\croutine.o: freeRTOS/include/croutine.h

@@ -1,0 +1,15 @@
+.\p04_fight_hal\queue.o: freeRTOS\queue.c
+.\p04_fight_hal\queue.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\p04_fight_hal\queue.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\p04_fight_hal\queue.o: freeRTOS/include/FreeRTOS.h
+.\p04_fight_hal\queue.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\p04_fight_hal\queue.o: F:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\p04_fight_hal\queue.o: freeRTOS\FreeRTOSConfig.h
+.\p04_fight_hal\queue.o: freeRTOS/include/projdefs.h
+.\p04_fight_hal\queue.o: freeRTOS/include/portable.h
+.\p04_fight_hal\queue.o: freeRTOS/include/deprecated_definitions.h
+.\p04_fight_hal\queue.o: freeRTOS/portable/portmacro.h
+.\p04_fight_hal\queue.o: freeRTOS/include/mpu_wrappers.h
+.\p04_fight_hal\queue.o: freeRTOS/include/task.h
+.\p04_fight_hal\queue.o: freeRTOS/include/list.h
+.\p04_fight_hal\queue.o: freeRTOS/include/queue.h
